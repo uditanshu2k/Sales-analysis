@@ -1,0 +1,8 @@
+ipykernel
+pandas
+pyspark
+seaborn
+plotly
+nbformat
+dash
+streamlit
